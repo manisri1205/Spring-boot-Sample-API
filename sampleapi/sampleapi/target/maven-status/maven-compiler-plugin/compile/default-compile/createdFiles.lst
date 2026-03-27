@@ -1,0 +1,4 @@
+com\example\sampleapi\repository\ItemRepository.class
+com\example\sampleapi\entity\Item.class
+com\example\sampleapi\controller\ItemController.class
+com\example\sampleapi\SampleapiApplication.class
